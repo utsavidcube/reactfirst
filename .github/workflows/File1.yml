@@ -15,7 +15,9 @@ jobs:
           node-version: 24
 
       - name: Install dependencies
-        run: npm install   # use `npm install` if you have no package-lock.json
+        run: npm install
+        working-directory: reactfirst
 
       - name: Build React app
         run: npm run build
+        working-directory: reactfirst
