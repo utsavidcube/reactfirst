@@ -21,3 +21,11 @@ jobs:
       - name: Build React app
         run: npm run build
         working-directory: reactfirst
+      - name: create-artifact
+        uses: actions/upload-artifact@v4
+        with:
+            name: reactbuildapp
+            path: /dist
+            retention: 7days
+          
+          
