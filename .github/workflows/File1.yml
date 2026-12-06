@@ -11,7 +11,7 @@ jobs:
           node-version: 24
           cache: npm 
       - name: install dependency
-        run: npm ci
+        run: npm install
       - name: make react buil
         run: npm run build
         
