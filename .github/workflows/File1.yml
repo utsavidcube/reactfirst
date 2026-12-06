@@ -1,1 +1,20 @@
+name: FristFlow
+on: workflow_dispatch
 
+jobs:
+  firstjob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DownloadRepo
+        uses: action/checkout@v7
+        with:
+          node-version: 24
+          cache: npm 
+      - name: install dependency
+        run: npm ci
+      - name: make react buil
+        run: npm run build
+        
+
+        
+        
